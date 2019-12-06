@@ -1,4 +1,6 @@
-## Study notes of Introduction to Deep Learning
+## Study notes of Introduction to Deep Learning 
+
+### based on the NumPy interface
 
 STAT 157, UC Berkeley, Spring 2019
 
