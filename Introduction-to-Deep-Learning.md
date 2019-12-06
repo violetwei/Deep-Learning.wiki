@@ -1,4 +1,6 @@
-## Study notes of STAT 157 - Introduction to Deep Learning, UC Berkeley, Spring 2019
+## Study notes of Introduction to Deep Learning
+
+STAT 157, UC Berkeley, Spring 2019
 
 ## Goals
 Introduction to Deep Learning 
