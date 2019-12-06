@@ -1,22 +1,22 @@
-### Classify Images
+#### Classify Images
 
-### Detect and Segment Objects
+#### Detect and Segment Objects
 
-### Style transfer
+#### Style transfer
 
-### Synthesize Faces
+#### Synthesize Faces
 
-### Analogies
+#### Analogies
 
-### Machine Translation
+#### Machine Translation
 
-### Text synthesis
+#### Text synthesis
 
-### Question answering
+#### Question answering
 
-### Image captioning
+#### Image captioning
 
-## Tools
+# Tools
 
 ## Python
 - Everyone is using it in machine learning & data science
