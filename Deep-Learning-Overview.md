@@ -35,3 +35,6 @@ conda install -c conda-forge rise
 
 # Linear Algebra
 GPUs love matrices and vectors (they have many processors)
+
+``` from mxnet import nd ```
+in MXNet scalars are NDArrays with just one statement 
