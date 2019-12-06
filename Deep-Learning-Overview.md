@@ -32,3 +32,6 @@ conda install -c conda-forge rise
 ## Apache MXNet Gluon
 - Scalability & ease of use
 - Imperative interface
+
+# Linear Algebra
+GPUs love matrices and vectors (they have many processors)
